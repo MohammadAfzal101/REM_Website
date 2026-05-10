@@ -21,14 +21,18 @@
     </div>
 
     <nav class="navbar">
-        <div class="logo">REM<span>_</span></div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <button class="resume-btn">Download CV</button>
+        <div class="nav-container">
+            <div class="logo">REM<span>_</span></div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#assignments">Assignments</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="resume-btn">CV <i class="fa-solid fa-download"></i></button>
+            </div>
+        </div>
     </nav>
 
     <main>
@@ -37,9 +41,9 @@
                 <span class="greeting">Hello, I'm</span>
                 <h1 class="glitch" data-text="Mohammed Afzal">Mohammed Afzal</h1>
                 <h2 class="subtitle">Engineer & Data Analyst</h2>
-                <p class="description">Creating state-of-the-art analytical dashboards, engineering projects, and
+                <p class="description">Creating state-of-the-art analytical dashboards, engineering assignments, and
                     intelligent
-                    simulations. Here is a showcase of my personal project portfolio.</p>
+                    simulations. Here is a showcase of my personal assignment portfolio.</p>
                 <div class="social-links">
                     <a href="#"><i class="fab fa-github"></i></a>
                     <a href="#"><i class="fab fa-linkedin-in"></i></a>
@@ -53,8 +57,8 @@
                     </div>
                     <div class="profile-stats">
                         <div class="stat">
-                            <h3>4+</h3>
-                            <p>Projects</p>
+                            <h3>9+</h3>
+                            <p>Assignments</p>
                         </div>
                         <div class="stat">
                             <h3>100%</h3>
@@ -65,39 +69,11 @@
             </div>
         </section>
 
-        <section id="skills" class="skills-section">
+        <section id="assignments" class="projects-section">
             <div class="section-header">
-                <h2>Technical Toolkit</h2>
-                <p>Technologies used in crafting seamless experiences</p>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-card glass-card">
-                    <i class="fa-brands fa-html5"></i>
-                    <h3>Frontend</h3>
-                    <p>Modern HTML5, Vanilla CSS3, Javascript, Next.js, Vite, React</p>
-                </div>
-                <div class="skill-card glass-card">
-                    <i class="fa-brands fa-python"></i>
-                    <h3>Backend</h3>
-                    <p>Django, Python, RESTful APIs, Node.js</p>
-                </div>
-                <div class="skill-card glass-card">
-                    <i class="fa-solid fa-chart-line"></i>
-                    <h3>Analytics</h3>
-                    <p>Data visualization, Dynamic Dashboards, Simulation Models</p>
-                </div>
-                <div class="skill-card glass-card">
-                    <i class="fa-solid fa-wand-magic-sparkles"></i>
-                    <h3>Design</h3>
-                    <p>Glassmorphism, Dark Modes, Micro-animations, Responsive UI</p>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects-section">
-            <div class="section-header">
-                <h2>Recent Work Profile</h2>
-                <p>Selected projects from our recent collaborations</p>
+                <span class="section-tag">Academic Work</span>
+                <h2>Assignments</h2>
+                <p>Here are some of my assignments</p>
             </div>
             <div class="projects-grid">
                 <!-- Project 1 -->
@@ -242,7 +218,8 @@
                     <div class="project-info">
                         <span class="tag">Research</span>
                         <h3>Gentle Giants: The Engineering of Offshore Wind Power</h3>
-                        <p>An in-depth notebook exploring the incredible engineering feats and mechanics behind modern
+                        <p>Assignment 9: An in-depth notebook exploring the incredible engineering feats and mechanics
+                            behind modern
                             offshore wind energy.</p>
                     </div>
                 </div>
@@ -257,7 +234,8 @@
                     <div class="project-info">
                         <span class="tag">Case Study</span>
                         <h3>Engineering The Horizon (REM)</h3>
-                        <p>A smart poster comparing fixed-bottom efficiency (East Anglia ONE) vs the floating frontier
+                        <p>Assignment 9: A smart poster comparing fixed-bottom efficiency (East Anglia ONE) vs the
+                            floating frontier
                             (Hywind Scotland) in offshore wind case studies.</p>
                     </div>
                 </div>
@@ -273,7 +251,7 @@
                     </div>
                     <div class="project-info">
                         <span class="tag">Assignment</span>
-                        <h3>Assn 9: Design Based Assignment on REM Applications</h3>
+                        <h3>Assignment 9: Design Based Assignment on REM Applications</h3>
                         <p>A comprehensive video presentation and design-based assignment focusing on Renewable Energy
                             Management applications.</p>
                     </div>
@@ -290,21 +268,65 @@
                     </div>
                     <div class="project-info">
                         <span class="tag">Assignment</span>
-                        <h3>Assn 10: REM WebPage: Student Work Profile</h3>
-                        <p>A collective web platform showcasing various student work profiles and project portfolios integrated within the REM workspace.</p>
+                        <h3>Assignment 10: REM WebPage: Student Work Profile</h3>
+                        <p>A collective web platform showcasing various student work profiles and assignment portfolios
+                            integrated within the REM workspace.</p>
                     </div>
                 </div>
 
             </div>
         </section>
 
+        <section id="skills" class="skills-section">
+            <div class="section-header">
+                <span class="section-tag">Capabilities</span>
+                <h2>Technical Toolkit</h2>
+                <p>Technologies used in crafting seamless experiences</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <h3>Frontend</h3>
+                    <p>Modern HTML5, Vanilla CSS3, Javascript, Next.js, Vite, React</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-python"></i>
+                    </div>
+                    <h3>Backend</h3>
+                    <p>Django, Python, RESTful APIs, Node.js</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3>Analytics</h3>
+                    <p>Data visualization, Dynamic Dashboards, Simulation Models</p>
+                </div>
+                <div class="skill-card glass-card">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3>Design</h3>
+                    <p>Glassmorphism, Dark Modes, Micro-animations, Responsive UI</p>
+                </div>
+            </div>
+        </section>
+
         <section id="contact" class="contact-section">
             <div class="glass-card contact-box">
+                <span class="section-tag">Let's Connect</span>
                 <h2>Ready for your next creation?</h2>
-                <p>Let's build something extraordinary together.</p>
+                <p>Let's build something extraordinary together. Reach out for collaborations or inquiries.</p>
                 <div class="contact-form">
-                    <input type="text" placeholder="Prompt your next project idea..." class="glass-input">
+                    <input type="text" placeholder="Prompt your next assignment idea..." class="glass-input">
                     <button class="primary-btn">Initialize <i class="fa-solid fa-terminal"></i></button>
+                </div>
+                <div class="contact-footer-links">
+                    <a href="mailto:afzal@example.com"><i class="fa-solid fa-envelope"></i> afzal@example.com</a>
+                    <a href="#"><i class="fa-solid fa-location-dot"></i> Mumbai, India</a>
                 </div>
             </div>
         </section>

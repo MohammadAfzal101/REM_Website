@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Navbar scroll effect
     const navbar = document.querySelector('.navbar');
-    
+
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
             navbar.classList.add('scrolled');
@@ -11,7 +11,9 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // Smooth scrolling for navigation links
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    const navLinks = document.querySelectorAll('.nav-links a');
+
+    navLinks.forEach(anchor => {
         anchor.addEventListener('click', function (e) {
             e.preventDefault();
 
@@ -20,26 +22,51 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (targetElement) {
                 window.scrollTo({
-                    top: targetElement.offsetTop - 80,
+                    top: targetElement.offsetTop - 100,
                     behavior: 'smooth'
                 });
             }
         });
     });
 
+    // Highlight active nav link on scroll
+    const sections = document.querySelectorAll('section');
+
+    const highlightNavLink = () => {
+        let scrollY = window.pageYOffset;
+
+        sections.forEach(current => {
+            const sectionHeight = current.offsetHeight;
+            const sectionTop = current.offsetTop - 200; // Increased offset for better detection
+            const sectionId = current.getAttribute('id');
+
+            if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${sectionId}`) {
+                        link.classList.add('active');
+                    }
+                });
+            }
+        });
+    };
+
+    window.addEventListener('scroll', highlightNavLink);
+    highlightNavLink(); // Initial call
+
     // Simple interaction on the form button
     const initBtn = document.querySelector('.primary-btn');
     const inputField = document.querySelector('.glass-input');
 
-    if(initBtn && inputField) {
+    if (initBtn && inputField) {
         initBtn.addEventListener('click', () => {
-            if(inputField.value.trim() !== '') {
+            if (inputField.value.trim() !== '') {
                 initBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Processing...';
                 setTimeout(() => {
                     initBtn.innerHTML = '<i class="fa-solid fa-check"></i> Initialized';
                     initBtn.style.background = 'linear-gradient(135deg, #10b981 0%, #059669 100%)';
                     inputField.value = '';
-                    
+
                     setTimeout(() => {
                         initBtn.innerHTML = 'Initialize <i class="fa-solid fa-terminal"></i>';
                         initBtn.style.background = '';
@@ -62,7 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const rect = card.getBoundingClientRect();
             const x = e.clientX - rect.left;
             const y = e.clientY - rect.top;
-            
+
             card.style.setProperty('--mouse-x', `${x}px`);
             card.style.setProperty('--mouse-y', `${y}px`);
         });
@@ -76,7 +103,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const randomX = Math.random() * 60 - 30; // -30px to 30px
             const randomY = Math.random() * 60 - 30; // -30px to 30px
             const randomRot = Math.random() * 6 - 3; // -3deg to 3deg
-            
+
             profileCard.style.setProperty('--random-x', `${randomX}px`);
             profileCard.style.setProperty('--random-y', `${randomY}px`);
             profileCard.style.setProperty('--random-rot', `${randomRot}deg`);
